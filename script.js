@@ -270,3 +270,10 @@ document.getElementById('novaTarefaInput').onkeydown = (e) => {
         document.getElementById('addTarefaBtn').click();
     }
 };
+
+window.salvarPaciente = salvarPaciente;
+window.prepararEdicao = prepararEdicao;
+window.excluirPaciente = excluirPaciente;
+window.visualizarCronograma = visualizarCronograma;
+window.alternarTarefa = alternarTarefa;
+window.removerTarefa = removerTarefa;
